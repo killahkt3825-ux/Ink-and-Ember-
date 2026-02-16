@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ink & Ember – Words That Touch the Soul</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Ink & Ember – Words That Touch the Soul</h1>
+      <p class="hero-sub">Some things the heart knows, but the lips cannot speak. We give your soul a voice.</p>
+      <div class="cta-buttons">
+        <a href="love-letter.html" class="cta-btn">💌 Order a Love Letter</a>
+        <a href="journal.html" class="cta-btn">📖 Create Your Journal</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Love Letters Section -->
+  <section class="section letters">
+    <div class="container">
+      <div class="text">
+        <h2>Speak your heart when words fail</h2>
+        <p>Every love letter is hand-crafted to be sacred, raw, playful, and literary. A piece of your soul, in words.</p>
+        <div class="pricing">
+          <div class="tier">
+            <h3>Basic</h3>
+            <p>$15 – Short & heartfelt</p>
+          </div>
+          <div class="tier">
+            <h3>Premium</h3>
+            <p>$30 – Longer, more poetic</p>
+          </div>
+          <div class="tier">
+            <h3>Sacred Edition</h3>
+            <p>$45 – Ritualistic, sealed PDF</p>
+          </div>
+        </div>
+        <a href="love-letter.html" class="cta-btn">💌 Order Your Love Letter</a>
+      </div>
+      <div class="preview">
+        <div class="sample-letter">
+          <p><em>“I see you—not just the moments that glitter, but the quiet shadows you carry. In your silence, I hear your truths; in your laughter, I feel the light of your soul...”</em></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Relationship Journals Section -->
+  <section class="section journals">
+    <div class="container reverse">
+      <div class="preview">
+        <div class="sample-journal">
+          <p><em>*Sacred Spaces Between Us* – Write one thing you’ve been holding onto that weighs on your heart. Imagine releasing it…</em></p>
+        </div>
+      </div>
+      <div class="text">
+        <h2>Reconnect. Reflect. Renew.</h2>
+        <p>Guided journals with prompts for reflection, forgiveness, and shared dreams. Sacred, playful, and intimate.</p>
+        <div class="pricing">
+          <div class="tier">
+            <h3>Digital Journal</h3>
+            <p>$10 – Interactive PDF</p>
+          </div>
+          <div class="tier">
+            <h3>Print + Digital</h3>
+            <p>$25 – PDF + Print-ready version</p>
+          </div>
+        </div>
+        <a href="journal.html" class="cta-btn">📖 Create Your Journal</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="section how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>1. Share Your Story</h3>
+        <p>Answer a few questions about your relationship, memories, or intentions.</p>
+      </div>
+      <div class="step">
+        <h3>2. We Craft the Magic</h3>
+        <p>Hand-crafted letters and journals with intention, honesty, and artistry.</p>
+      </div>
+      <div class="step">
+        <h3>3. Receive & Share</h3>
+        <p>Delivered digitally or printed, ready to move hearts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about">
+    <h2>Why Ink & Ember?</h2>
+    <p>Words are sacred. Love is sacred. Every emotion deserves to be seen, heard, and honored. We help you express what can’t be said, reconnect souls, and make romance feel playful, intimate, and real.</p>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial">
+      <p>“The love letter made me cry… the kind that comes from being truly seen.” – Emma L.</p>
+    </div>
+    <div class="testimonial">
+      <p>“Our journal journey brought us closer than ever. Sacred, playful, deeply moving.” – Jordan & Mia</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Words are sacred. Love is sacred. Let your hearts speak.</p>
+    <div class="footer-cta">
+      <a href="love-letter.html" class="cta-btn">💌 Order a Love Letter</a>
+      <a href="journal.html" class="cta-btn">📖 Create Your Journal</a>
+    </div>
+  </footer>
+
+</body>
+</html>
